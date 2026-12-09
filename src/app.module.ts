@@ -13,7 +13,7 @@ import {ClientsModule, Transport} from  '@nestjs/microservices'
         options:{
           urls:['amqp://guest:guest@localhost:5672'],
           queue:"kitchen_queue",
-          queueOptions:{isDurable:process.env.NODE_ENV === "production"}
+          queueOptions:{durable:true}
         }
       }
     ])
